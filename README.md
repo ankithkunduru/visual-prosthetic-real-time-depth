@@ -17,7 +17,8 @@ Run these in your terminal:
 
 ## How to run our evaluation experiment:
 
-Download evaluation.py, aggregate_results.py, and put it in a folder also containing the "scenes" folder
+Pull this repo, and open the "scenes" folder. In "scenes", add your own images of "blocked" "left" "right" or "straight" within those respective folders. Add at least 3 images per category for good results.
+
 Open evaluation.py and edit your participant name (If you forget to edit this, you can just change the name of the generated folder in Results.
 In the same conda environment as the real-time system, run:
 	python evaluation.py
